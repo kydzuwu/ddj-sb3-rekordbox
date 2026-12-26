@@ -1,0 +1,13 @@
+@file,1,DDJ-SB2
+#name,function,type,input,deck1,deck2,deck3,deck4,output,deck1,deck2,deck3,deck4,option,comment
+JogScratch,JogScratch,JogRotate,B022,0,1,,,,,,,,RO,SB3 jog top (vinyl on) - scratch
+JogPitchBend,JogPitchBend,JogRotate,B023,0,1,,,,,,,,RO,SB3 jog top (vinyl off) - pitch bend
+JogSearch,JogSearch,Difference,B01F,0,1,,,,,,,,RO,SB3 shift + jog top - search
+JogTouch,JogTouch,JogTouch,9036,0,1,,,,,,,,RO,SB3 jog touch
+JogTouch,JogTouch+Shift,JogTouch,9067,0,1,,,,,,,,RO,SB3 jog touch (shift)
+WheelPitchBend,WheelPitchBend,JogRotate,B021,0,1,,,,,,,,RO,SB3 jog side - pitch bend
+WheelSearch,WheelSearch,JogRotate,B026,0,1,,,,,,,,RO,SB3 shift + jog side - search
+JogRatency,JogRatency,Parameter,FFF2,,,,,,,,,,Value=4,unused
+MidiOutInterval,MidiOutInterval,Parameter,FFF3,,,,,,,,,,Value=2,
+PageLeft_PadMode3,BeatJumpPage1,Button,9070,0,1,,,,,,,,,SB3 SAMPLER pressed again (via bridge) - beat jump page 1
+PageRight_PadMode3,BeatJumpPage2,Button,9071,0,1,,,,,,,,,SB3 SAMPLER pressed again (via bridge) - beat jump page 2
